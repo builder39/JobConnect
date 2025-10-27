@@ -1,2 +1,0 @@
-# JobConnect
-JobConnect Privacy Policy
